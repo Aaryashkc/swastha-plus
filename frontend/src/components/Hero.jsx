@@ -34,7 +34,7 @@ const DecorativeDots = ({ count = 6 }) => (
 );
 
 // Main component
-const Hero = () => {
+const HeroPage = () => {
   const handleContactClick = () => {
     // Add your contact navigation logic here
     console.log('Contact button clicked');
@@ -107,4 +107,4 @@ const Hero = () => {
   );
 };
 
-export default Hero;
+export default HeroPage;

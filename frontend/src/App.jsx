@@ -4,6 +4,8 @@ import HomePage from './pages/HomePage'
 import { Toaster } from 'react-hot-toast'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import OurTeam from './pages/OurTeam'
+import ContactSection from './components/ContactSection'
 
 const App = () => {
   return (
@@ -12,6 +14,8 @@ const App = () => {
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/our-team" element={<OurTeam />} />
+          <Route path="/contact" element={<ContactSection />} />
         </Routes>
       </main>
       <Footer />

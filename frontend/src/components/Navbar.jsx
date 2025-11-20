@@ -15,8 +15,8 @@ const NAV_LINKS = [
   { id: 'works', name: 'Works', href: '#works' },
   { id: 'statistic', name: 'Statistic', href: '#statistic' },
   { id: 'client', name: 'Client', href: '#client' },
-  { id: 'team', name: 'Our Team', href: '#team' },
-  { id: 'contact', name: 'Contact', href: '#contact' }
+  { id: 'team', name: 'Our Team', href: '/our-team' },
+  { id: 'contact', name: 'Contact', href: '/contact' }
 ];
 
 const COLORS = {
@@ -29,7 +29,7 @@ const COLORS = {
 // Logo Component
 const Logo = () => (
   <a 
-    href="#home" 
+    href="/" 
     className="flex items-center group"
     aria-label="Swastha Plus Home"
   >
